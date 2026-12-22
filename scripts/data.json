@@ -1,6 +1,6 @@
 {
- "contributions": 1146,
- "commits": 719,
+ "contributions": 1159,
+ "commits": 732,
  "longest_streak": 12,
  "days": [
   0,
@@ -356,29 +356,30 @@
   0,
   5,
   1,
-  2,
+  3,
+  1,
+  1,
+  1,
   0,
+  9,
+  1,
+  1,
+  1,
+  1,
+  1,
   0,
-  0,
-  0,
-  6,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
+  1,
   0
  ],
  "repos": 23,
  "langs": [
   [
    "Python",
-   47.3
+   47.1
   ],
   [
    "TypeScript",
-   37.3
+   37.6
   ],
   [
    "Astro",
@@ -400,42 +401,42 @@
  "merged": [
   {
    "repo": "bytedance/deer-flow",
-   "stars": 86659,
+   "stars": 86694,
    "title": "test(backend): fix three more Windows-host test failures"
   },
   {
    "repo": "PrefectHQ/prefect",
-   "stars": 24361,
+   "stars": 24366,
    "title": "Fix 500 from flow run list endpoints when a parameter exceeds 64 bits"
   },
   {
    "repo": "pipecat-ai/pipecat",
-   "stars": 17978,
+   "stars": 18062,
    "title": "Bound websocket sends so a peer that stops reading can't stall the pipeline"
   },
   {
    "repo": "pipecat-ai/pipecat",
-   "stars": 17978,
+   "stars": 18062,
    "title": "Close the aiohttp session FalSTTService creates"
   },
   {
    "repo": "livekit/agents",
-   "stars": 15917,
+   "stars": 15972,
    "title": "fix(meta): don't delay Muse STT audio by the websocket connect time"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13858,
+   "stars": 13862,
    "title": "Mark deleted ids in a single pass in Terms.delete"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13858,
+   "stars": 13862,
    "title": "Select top results instead of sorting every score in numpy and torch ANN search"
   },
   {
    "repo": "truera/trulens",
-   "stars": 3728,
+   "stars": 3731,
    "title": "feat(feedback): add role adherence conversation metric"
   },
   {
@@ -445,7 +446,7 @@
   },
   {
    "repo": "docling-project/docling-core",
-   "stars": 310,
+   "stars": 311,
    "title": "fix(origin): accept application/zip MIME type"
   },
   {
