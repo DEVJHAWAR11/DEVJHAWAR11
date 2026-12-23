@@ -1,6 +1,6 @@
 {
- "contributions": 1159,
- "commits": 732,
+ "contributions": 1185,
+ "commits": 737,
  "longest_streak": 12,
  "days": [
   0,
@@ -369,7 +369,8 @@
   1,
   0,
   1,
-  0
+  24,
+  2
  ],
  "repos": 23,
  "langs": [
@@ -401,38 +402,63 @@
  "merged": [
   {
    "repo": "bytedance/deer-flow",
-   "stars": 86694,
+   "stars": 86716,
+   "title": "fix(tui): exit cleanly when the output pipe is closed on Windows"
+  },
+  {
+   "repo": "bytedance/deer-flow",
+   "stars": 86716,
    "title": "test(backend): fix three more Windows-host test failures"
   },
   {
+   "repo": "bytedance/deer-flow",
+   "stars": 86716,
+   "title": "test(backend): time linear-scan checks with perf_counter on Windows"
+  },
+  {
    "repo": "PrefectHQ/prefect",
-   "stars": 24366,
+   "stars": 24372,
    "title": "Fix 500 from flow run list endpoints when a parameter exceeds 64 bits"
   },
   {
    "repo": "pipecat-ai/pipecat",
-   "stars": 18062,
+   "stars": 18110,
    "title": "Bound websocket sends so a peer that stops reading can't stall the pipeline"
   },
   {
    "repo": "pipecat-ai/pipecat",
-   "stars": 18062,
+   "stars": 18110,
    "title": "Close the aiohttp session FalSTTService creates"
   },
   {
    "repo": "livekit/agents",
-   "stars": 15972,
+   "stars": 15996,
    "title": "fix(meta): don't delay Muse STT audio by the websocket connect time"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13862,
+   "stars": 13866,
+   "title": "Filter each topic once in Graph.delete"
+  },
+  {
+   "repo": "neuml/txtai",
+   "stars": 13866,
    "title": "Mark deleted ids in a single pass in Terms.delete"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13862,
+   "stars": 13866,
+   "title": "Resolve graph search result ids with a single scan"
+  },
+  {
+   "repo": "neuml/txtai",
+   "stars": 13866,
    "title": "Select top results instead of sorting every score in numpy and torch ANN search"
+  },
+  {
+   "repo": "neuml/txtai",
+   "stars": 13866,
+   "title": "Use a set for delete checks in IVFSparse and GGML"
   },
   {
    "repo": "truera/trulens",
@@ -441,7 +467,7 @@
   },
   {
    "repo": "PyCalendar/icalendar",
-   "stars": 1199,
+   "stars": 1200,
    "title": "Add vCalAddress.uri property"
   },
   {
@@ -480,7 +506,7 @@
    "title": "Redesign hero and add light/dark theme"
   }
  ],
- "opened": 22,
+ "opened": 32,
  "articles": [
   {
    "title": "Bigger AI models aren't always better: how a 70B model beat a 280B one by reading more",
