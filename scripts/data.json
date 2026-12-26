@@ -372,6 +372,7 @@
   24,
   2,
   0,
+  0,
   0
  ],
  "repos": 23,
@@ -404,62 +405,62 @@
  "merged": [
   {
    "repo": "bytedance/deer-flow",
-   "stars": 86773,
+   "stars": 86793,
    "title": "fix(tui): exit cleanly when the output pipe is closed on Windows"
   },
   {
    "repo": "bytedance/deer-flow",
-   "stars": 86773,
+   "stars": 86793,
    "title": "test(backend): fix three more Windows-host test failures"
   },
   {
    "repo": "bytedance/deer-flow",
-   "stars": 86773,
+   "stars": 86793,
    "title": "test(backend): time linear-scan checks with perf_counter on Windows"
   },
   {
    "repo": "PrefectHQ/prefect",
-   "stars": 24376,
+   "stars": 24384,
    "title": "Fix 500 from flow run list endpoints when a parameter exceeds 64 bits"
   },
   {
    "repo": "pipecat-ai/pipecat",
-   "stars": 18164,
+   "stars": 18184,
    "title": "Bound websocket sends so a peer that stops reading can't stall the pipeline"
   },
   {
    "repo": "pipecat-ai/pipecat",
-   "stars": 18164,
+   "stars": 18184,
    "title": "Close the aiohttp session FalSTTService creates"
   },
   {
    "repo": "livekit/agents",
-   "stars": 16030,
+   "stars": 16046,
    "title": "fix(meta): don't delay Muse STT audio by the websocket connect time"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13872,
+   "stars": 13886,
    "title": "Filter each topic once in Graph.delete"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13872,
+   "stars": 13886,
    "title": "Mark deleted ids in a single pass in Terms.delete"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13872,
+   "stars": 13886,
    "title": "Resolve graph search result ids with a single scan"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13872,
+   "stars": 13886,
    "title": "Select top results instead of sorting every score in numpy and torch ANN search"
   },
   {
    "repo": "neuml/txtai",
-   "stars": 13872,
+   "stars": 13886,
    "title": "Use a set for delete checks in IVFSparse and GGML"
   },
   {
